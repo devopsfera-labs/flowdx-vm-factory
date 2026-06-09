@@ -1,0 +1,49 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.*
+*.local
+
+# Logs
+*.log
+
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+
+# Packer
+packer_cache/
+*.pkrvars.hcl
+*.auto.pkrvars.hcl
+
+# VM images and heavy artifacts
+*.qcow2
+*.iso
+*.raw
+
+# Generated artifacts
+dist/
+
+# Secrets / keys
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Ansible
+*.retry
+.ansible/
+
+# Temporary files
+.tmp/
+.cache/
